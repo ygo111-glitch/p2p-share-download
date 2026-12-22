@@ -1,11 +1,12 @@
 # P2P Share 다운로드
 
-기기끼리 파일·텍스트를 바로 주고받는 앱 (Windows · Android)
+기기끼리 파일·텍스트를 바로 주고받는 앱 — 이 페이지는 **Windows 프로그램** 다운로드 페이지예요.
 
-## 최신 버전 받기
+## Windows 최신 버전 받기
 - **Windows 설치 파일**: [P2PShare-Setup.exe](https://github.com/ygo111-glitch/p2p-share-download/releases/latest/download/P2PShare-Setup.exe)
 - **Windows 설치 없이 쓰기**: [P2PShare-Windows-portable.zip](https://github.com/ygo111-glitch/p2p-share-download/releases/latest/download/P2PShare-Windows-portable.zip) (압축을 풀고 `p2p_share.exe` 실행)
-- **Android**: [P2PShare.apk](https://github.com/ygo111-glitch/p2p-share-download/releases/latest/download/P2PShare.apk)
+
+**Android 휴대폰 앱**은 Google Play에서 받을 수 있어요 (출시 준비 중).
 
 모든 버전: [Releases](https://github.com/ygo111-glitch/p2p-share-download/releases)
 
