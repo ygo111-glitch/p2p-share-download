@@ -45,7 +45,7 @@ Fast Share(이하 "앱")는 기기와 기기 사이에 파일과 텍스트를 �
 - 앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.
 
 ## 9. 문의
-- 이메일: (개발자 이메일을 적어 주세요)
+- 이메일: ygo111@gadelab.net
 
 ---
 
@@ -60,4 +60,4 @@ Fast Share transfers files and text directly between devices. The developer does
 - Camera is used only to scan QR codes; images are not stored or sent.
 - Retention and deletion: the developer keeps no personal information, files or text, so there is nothing to request deletion of. Received files can be deleted on your device at any time, and app settings are removed when you uninstall the app. Codes, device names and network information handled by the relay service are discarded when the connection ends or the code expires (10 minutes).
 - The app is not directed at children.
-- Contact: (developer email)
+- Contact: ygo111@gadelab.net
