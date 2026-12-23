@@ -1,8 +1,8 @@
-# P2P Share 개인정보처리방침 (Privacy Policy)
+# Fast Share 개인정보처리방침 (Privacy Policy)
 
-시행일: 2026-12-22
+시행일: 2026-12-23
 
-P2P Share(이하 "앱")는 기기와 기기 사이에 파일과 텍스트를 직접 주고받는 앱입니다. 개발자는 사용자를 식별하는 개인정보를 수집하거나 보관하지 않습니다. 다만 Android 앱은 무료로 제공하기 위해 Google AdMob 광고를 보여 주며, 이 과정에서 Google이 아래 "광고" 항목의 정보를 처리할 수 있습니다.
+Fast Share(이하 "앱")는 기기와 기기 사이에 파일과 텍스트를 직접 주고받는 앱입니다. 개발자는 사용자를 식별하는 개인정보를 수집하거나 보관하지 않습니다. 다만 Android 앱은 무료로 제공하기 위해 Google AdMob 광고를 보여 주며, 이 과정에서 Google이 아래 "광고" 항목의 정보를 처리할 수 있습니다.
 
 ## 1. 수집하는 정보
 - 앱은 회원가입이 없고, 이름·이메일·전화번호·위치·연락처를 수집하지 않습니다.
@@ -12,7 +12,7 @@ P2P Share(이하 "앱")는 기기와 기기 사이에 파일과 텍스트를 직
 ## 2. 주고받는 파일과 텍스트
 - 파일과 텍스트는 사용자가 연결한 상대 기기로만 전송되며, 개발자 서버에 저장되지 않습니다.
 - 전송 내용은 항상 암호화됩니다 (인터넷 연결: WebRTC DTLS / 같은 네트워크: TLS).
-- 받은 파일은 사용자의 기기(Android: Download/P2PShare, Windows: 다운로드\P2PShare 또는 사용자가 정한 폴더)에만 저장됩니다.
+- 받은 파일은 사용자의 기기(Android: Download/FastShare, Windows: 다운로드\FastShare 또는 사용자가 정한 폴더)에만 저장됩니다.
 
 ## 3. 연결 중개 서버 (인터넷 연결 방식)
 - 두 기기를 6자리 코드로 이어 주기 위해 Cloudflare에서 운영되는 중개 서버를 사용합니다.
@@ -45,10 +45,10 @@ P2P Share(이하 "앱")는 기기와 기기 사이에 파일과 텍스트를 직
 
 # Privacy Policy (English)
 
-P2P Share transfers files and text directly between devices. The developer does not collect or store personal information.
+Fast Share transfers files and text directly between devices. The developer does not collect or store personal information.
 
 - No account and no analytics. We do not collect names, emails, phone numbers, location or contacts.
-- The Android app shows ads from Google AdMob (the Windows app has no ads). To serve ads and prevent fraud, Google may collect and process device identifiers such as the advertising ID, approximate location (from IP address), ad and app interaction data, and diagnostics. Your files, text, device name and connection codes are never used for ads or sent to Google. You can reset or delete the advertising ID or opt out of personalized ads in your device settings; where consent is required (e.g. the EEA/UK), the app asks for it and you can change it later in Settings → "광고 개인정보 설정". See https://policies.google.com/technologies/partner-sites
+- The Android app shows ads from Google AdMob (the Windows app has no ads). To serve ads and prevent fraud, Google may collect and process device identifiers such as the advertising ID, approximate location (from IP address), ad and app interaction data, and diagnostics. Your files, text, device name and connection codes are never used for ads or sent to Google. You can reset or delete the advertising ID or opt out of personalized ads in your device settings; where consent is required (e.g. the EEA/UK), the app asks for it and you can change it later in Settings → "Ad privacy settings". See https://policies.google.com/technologies/partner-sites
 - Files and text go only to the device you connect to, always encrypted (WebRTC DTLS or TLS), and are never stored on our servers.
 - To pair devices with a 6-digit code, the app uses a relay service hosted on Cloudflare. While connecting, it processes the code, the device name you chose and network information (such as IP addresses) needed to establish the connection. This information is not retained after the connection. If a direct connection is not possible, data passes through a relay hosted on Cloudflare. It is end-to-end encrypted between the two devices (X25519 key exchange + ChaCha20-Poly1305), so the relay cannot read it, and nothing is stored.
 - Camera is used only to scan QR codes; images are not stored or sent.
