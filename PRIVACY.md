@@ -35,10 +35,16 @@ Fast Share(이하 "앱")는 기기와 기기 사이에 파일과 텍스트를 �
 - 카메라: 상대 기기의 QR 코드를 찍을 때만 사용합니다. 사진을 저장하거나 전송하지 않습니다.
 - 인터넷·네트워크 상태: 기기 간 연결에 사용합니다.
 
-## 7. 아동
+## 7. 보관과 삭제
+- 개발자는 사용자의 개인정보, 파일, 텍스트를 보관하지 않으므로 삭제를 요청할 데이터가 없습니다.
+- 받은 파일은 사용자가 기기에서 직접 지울 수 있습니다. 기기 이름 같은 앱 설정과 보안 인증서는 앱을 삭제하면 함께 지워집니다.
+- 연결 중개 서버가 처리한 연결 코드·기기 이름·네트워크 정보는 연결이 끝나거나 코드가 만료되면(10분) 지워집니다.
+- 광고를 위해 Google이 처리한 정보는 위 "광고" 항목의 방법으로 관리할 수 있습니다.
+
+## 8. 아동
 - 앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.
 
-## 8. 문의
+## 9. 문의
 - 이메일: (개발자 이메일을 적어 주세요)
 
 ---
@@ -52,4 +58,6 @@ Fast Share transfers files and text directly between devices. The developer does
 - Files and text go only to the device you connect to, always encrypted (WebRTC DTLS or TLS), and are never stored on our servers.
 - To pair devices with a 6-digit code, the app uses a relay service hosted on Cloudflare. While connecting, it processes the code, the device name you chose and network information (such as IP addresses) needed to establish the connection. This information is not retained after the connection. If a direct connection is not possible, data passes through a relay hosted on Cloudflare. It is end-to-end encrypted between the two devices (X25519 key exchange + ChaCha20-Poly1305), so the relay cannot read it, and nothing is stored.
 - Camera is used only to scan QR codes; images are not stored or sent.
+- Retention and deletion: the developer keeps no personal information, files or text, so there is nothing to request deletion of. Received files can be deleted on your device at any time, and app settings are removed when you uninstall the app. Codes, device names and network information handled by the relay service are discarded when the connection ends or the code expires (10 minutes).
+- The app is not directed at children.
 - Contact: (developer email)
